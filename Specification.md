@@ -11,6 +11,11 @@ Whenever he buys something, spaghetti or Oreo alike, Peter enters the amount he 
 
 ## Vanessa
 
+# Features
+- Tracking
+  - Expenses
+  - Debts
+
 # Screens
 ## Input
 The input screens contains fields for
